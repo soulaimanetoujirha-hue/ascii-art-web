@@ -8,7 +8,9 @@ New to the code? Read [LEARN.md](LEARN.md): it explains the idea, every function
 
 ## Authors
 
-- Soulaimane Toujirha
+This was a team project at grit:lab.
+
+- Soulaimane Toujirha and teammates
 
 ## Usage: how to run
 
